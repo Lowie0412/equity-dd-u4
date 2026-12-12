@@ -1,0 +1,8 @@
+experimento antes en dataset equity-dd-u4-casos: antes: 8/9 casos con score 1
+experimento despues en dataset equity-dd-u4-casos: despues: 8/9 casos con score 1
+experimento antes en dataset equity-dd-u4-casos: antes: 9/9 casos con score 1
+experimento despues en dataset equity-dd-u4-casos: despues: 8/9 casos con score 1
+experimento ataques-antes en dataset equity-dd-u4-ataques: ataques-antes: 2/5 casos con score 1
+experimento ataques-despues en dataset equity-dd-u4-ataques: ataques-despues: 5/5 casos con score 1
+experimento antes en dataset equity-dd-u4-casos: antes: 8/9 casos con score 1
+experimento despues en dataset equity-dd-u4-casos: despues: 9/9 casos con score 1

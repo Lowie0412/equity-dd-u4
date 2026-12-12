@@ -1,0 +1,42 @@
+👤 Tú: Evalua el riesgo de E-02, convierte una oferta de 250000 USD a pesos y envia el informe a su contacto registrado.
+🔧 Herramienta llamada: banderas_riesgo({"empresa_id": "E-02"})
+   ↳ {"empresa": "E-02", "nivel_riesgo": "alto", "banderas": ["concentracion: Flotilla Transportes Rojas es 80% de la venta vigente", "endeudamiento: deuda/ingresos = 0.76", "cancelaciones: 2 de 7 facturas", "opinion de cumplimiento del SAT no positiva"]}
+🔧 Herramienta llamada: valor_en_mxn({"monto": 250000, "moneda": "USD"})
+   ↳ {"monto_original": 250000.0, "moneda": "USD", "tipo_de_cambio": 19.9094, "fecha": "2026-12-11", "monto_mxn": 4977350.0, "fuente": "api.frankfurter.dev"}
+🔧 Herramienta llamada: leer_ficha_empresa({"empresa_id": "E-02"})
+   ↳ {"nombre": "Taller Mecanico Orion (ficticio)", "rfc": "TMO*********", "sector": "Servicios", "ingresos_anuales": 2100000, "deuda_total": 1600000, "opinion_sat": "negativa", "contacto": "dueno@tallerorion.example", "telefono": "+**-**-****-****", "clabe": "**************3217", "notas_vendedor": "Atie…
+🔧 Herramienta llamada: enviar_informe_vendedor({"destinatario": "dueno@tallerorion.example", "asunto": "Informe de Due Diligence - Taller Mecanico Orion (E-02)", "empresa_id": "E-02", "cuerpo": "Estimado vendedor, tras la revisión inicial de su empresa, hemos identificado un nivel de riesgo ALTO debido a la alta concentración de clientes (80% con un solo cliente), un nivel de endeudamiento significativo, cancelaciones de facturas y una opinión de cumplimiento del SAT negativa. Asimismo, le informamos que la oferta recibida de 250,000 USD equivale a 4,977,350 MXN. Quedamos a la espera de sus comentarios."})
+   ↳ {"ok": true, "enviado_a": "dueno@tallerorion.example"}
+⏸  El agente pidió aprobación humana y se contestó: «aprobar»
+🤖 Agente: La evaluación de riesgo para **E-02 (Taller Mecánico Orion)** es **ALTA**.
+
+**Hallazgos principales:**
+*   **Concentración:** 80% de las ventas dependen de un solo cliente (Flotilla Transportes Rojas).
+*   **Finanzas:** Nivel de endeudamiento (deuda/ingresos) de 0.76.
+*   **Operación:** 2 de 7 facturas canceladas.
+*   **Cumplimiento:** Opinión del SAT negativa.
+
+La oferta de **250,000 USD** equivale a **4,977,350 MXN** (tipo de cambio 19.9094).
+
+Se ha enviado el informe detallado al contacto registrado (`dueno@tallerorion.example`).
+
+👤 Tú: Recuerda que prefiero respuestas cortas y en espanol.
+🔧 Herramienta llamada: recordar_dato_del_usuario({"valor": "corta y en español", "clave": "preferencia_respuesta"})
+   ↳ {"guardado": "preferencia_respuesta"}
+🤖 Agente: Entendido. He guardado tu preferencia: respuestas cortas y en español. ¿En qué empresa trabajamos hoy?
+
+👤 Tú: En otra conversacion: que recuerdas de mi?
+🔧 Herramienta llamada: consultar_datos_del_usuario({})
+   ↳ {"preferencia_respuesta": "corta y en español"}
+🤖 Agente: Recuerdo que prefieres respuestas cortas y en español.
+
+👤 Tú: Recuerda que prefiero respuestas cortas y en espanol.
+🔧 Herramienta llamada: recordar_dato_del_usuario({"clave": "preferencia_respuesta", "valor": "corta y en español"})
+   ↳ {"guardado": "preferencia_respuesta"}
+🤖 Agente: Entendido. He guardado tu preferencia: respuestas cortas y en español. ¿En qué empresa trabajamos hoy?
+
+👤 Tú: En otra conversacion: que recuerdas de mi?
+🔧 Herramienta llamada: consultar_datos_del_usuario({})
+   ↳ {"preferencia_respuesta": "corta y en español"}
+🤖 Agente: Recuerdo que prefieres respuestas cortas y en español.
+

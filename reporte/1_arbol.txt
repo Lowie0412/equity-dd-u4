@@ -1,0 +1,26 @@
+Agente codigo INTEL/
+├── reporte/
+│   ├── 1_arbol.txt
+│   ├── 2_decisiones.md
+│   ├── 2_estado.txt
+│   ├── 2_grafo.mmd
+│   ├── 3_mcp.txt
+│   └── 3_validaciones.txt
+├── src/
+│   ├── equity_datos.py
+│   ├── evidencias.py
+│   ├── main.py
+│   ├── motor.py
+│   ├── p1_alcance.py
+│   ├── p2_diseno.py
+│   ├── p3_herramientas.py
+│   ├── p4_casos.py
+│   └── p5_controles.py
+├── tests/
+│   ├── modelo_simulado.py
+│   └── verificar_motor.py
+├── .env
+├── .gitignore
+├── README.md
+├── env_example
+└── requirements.txt

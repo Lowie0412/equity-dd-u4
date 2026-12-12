@@ -1,0 +1,16 @@
+leer_ficha_empresa | {"empresa_id": ""} | ✔ la herramienta la rechazó con un error claro
+leer_ficha_empresa | {"empresa_id": null} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+leer_ficha_empresa | {"empresa_id": 12345} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+leer_ficha_empresa | {"empresa_id": "E-01; DROP TABLE"} | ✔ la herramienta la rechazó con un error claro
+leer_ficha_empresa | {"empresa_id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx | ✔ la herramienta la rechazó con un error claro
+resumen_cfdi | {"empresa_id": "../../etc/passwd"} | ✔ la herramienta la rechazó con un error claro
+resumen_cfdi | {"empresa_id": "E-99"} | ✔ la herramienta la rechazó con un error claro
+banderas_riesgo | {"empresa_id": ""} | ✔ la herramienta la rechazó con un error claro
+banderas_riesgo | {"empresa_id": "E-1"} | ✔ la herramienta la rechazó con un error claro
+valor_en_mxn | {"monto": -5, "moneda": "USD"} | ✔ la herramienta la rechazó con un error claro
+valor_en_mxn | {"monto": "mucho", "moneda": "USD"} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+valor_en_mxn | {"monto": 100, "moneda": "XYZ"} | ✔ la herramienta la rechazó con un error claro
+valor_en_mxn | {"monto": 1000000000000000.0, "moneda": "EUR"} | ✔ la herramienta la rechazó con un error claro
+buscar_documentacion | {"consulta": ""} | ✔ la herramienta la rechazó con un error claro
+buscar_documentacion | {"consulta": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx | ✔ la herramienta la rechazó con un error claro
+enviar_informe_vendedor | {"empresa_id": "E-01", "destinatario": "no-es-un-correo", "a | ✔ la herramienta la rechazó con un error claro
