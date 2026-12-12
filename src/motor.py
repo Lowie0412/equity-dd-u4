@@ -636,7 +636,7 @@ def probar_reinicio(herramientas, tier, prompt, ruta="memoria_prueba.db", llm=No
 # Evidencias para el reporte, repositorio y autoevaluación
 # ══════════════════════════════════════════════════════════════════════════════
 def guardar_evidencia(nombre, texto, modo="w"):
-    """Guarda un texto en la carpeta reporte/ (viaja en el zip del repositorio). Tú agregas las capturas."""
+    """Guarda un texto en la carpeta reporte/ para conservar la evidencia de cada ejecución."""
     REPORTE_DIR.mkdir(parents=True, exist_ok=True)
     with open(REPORTE_DIR / nombre, modo, encoding="utf-8") as f:
         f.write(texto)
