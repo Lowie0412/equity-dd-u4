@@ -644,7 +644,7 @@ def guardar_evidencia(nombre, texto, modo="w"):
 
 
 def arbol(raiz, max_nivel=3):
-    """Árbol de carpetas (captura obligatoria de la sección 1)."""
+    """Árbol de carpetas (estructura del proyecto)."""
     raiz = Path(raiz)
     lineas = [raiz.name + "/"]
 

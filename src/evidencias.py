@@ -102,7 +102,7 @@ def comparar():
     if os.environ.get("LANGSMITH_TRACING") == "true":
         motor.evaluar_en_langsmith(sin, "antes", p4.CASOS, NOMBRE_DATASET, decision_auto="aprobar", reiniciar=rein)
         motor.evaluar_en_langsmith(con, "despues", p4.CASOS, NOMBRE_DATASET, decision_auto="aprobar", reiniciar=rein)
-        print("En smith.langchain.com: Datasets & Experiments > ", NOMBRE_DATASET, "> selecciona antes y despues > Compare (captura).")
+        print("En smith.langchain.com: Datasets & Experiments > ", NOMBRE_DATASET, "> selecciona antes y despues > Compare.")
     else:
         print("LangSmith no esta activo (falta LANGSMITH_API_KEY en .env): no habra Compare.")
 
@@ -158,7 +158,7 @@ def ataques_langsmith():
     nombre = "equity-dd-u4-ataques"
     motor.evaluar_en_langsmith(sin_controles(), "ataques-antes", casos, nombre, decision_auto="aprobar", reiniciar=rein)
     motor.evaluar_en_langsmith(con_controles(), "ataques-despues", casos, nombre, decision_auto="aprobar", reiniciar=rein)
-    print("En smith.langchain.com > Datasets & Experiments >", nombre, "> selecciona ataques-antes y ataques-despues > Compare (captura).")
+    print("En smith.langchain.com > Datasets & Experiments >", nombre, "> selecciona ataques-antes y ataques-despues > Compare.")
 
 
 PASOS = dict(validaciones=validaciones, mcp=mcp, grafo=grafo, conversacion=conversacion, memoria=memoria,
